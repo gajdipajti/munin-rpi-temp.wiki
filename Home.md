@@ -1,4 +1,5 @@
-# Welcome to the munin-rpi-temp wiki! [Blog post in hungarian](http://logout.hu/cikk/homerseklet_mero_pi/teljes.html)
+# Welcome to the munin-rpi-temp wiki! 
+[Blog post in hungarian](http://logout.hu/cikk/homerseklet_mero_pi/teljes.html)
 * rpi-internal-temp:
 
 ![rpi-internal-temp](http://logout.hu/dl/upc/2013-12/76219_rpi_internal_temp-day.png)
