@@ -36,6 +36,10 @@ You have to open the telephone hub and reorder the wires. In this setup the **4k
 **Note:** *The DHT11, DHT22, AM2302 sensors are very keen on the wiring length (<1m) and wiring quality. I hate them.*
 ![passive-hub](/figs/IMG_20210805_122427.jpg)
 
+### DS18B20
+
+![ds18b20](/figs/DS18B20-Symbol-200x300.png)
+
 ### Raspberry Pi
 
-...
+![rpi](/figs/76219_gpio.jpg)
