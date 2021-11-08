@@ -9,8 +9,8 @@ This page is only a recommendation.
 I recommend using 4-wire flat telephone cable (braided copper 4x7x0.12mm,
 AWG 28). The used wires are:
 
-* Yellow - data
-* Green - VCC
+* Yellow - VCC
+* Green - OneWireData
 * Red - Not used
 * Black - GND
 
@@ -28,18 +28,11 @@ The cable is crimped into an RJ11 connector.
 
 You have to open the telephone hub and reorder the wires. In this setup the **4k7 resistor** was placed inside the first hub. In later setups I soldered it directly onto the raspberry pi. The order is the same:
 
-* Yellow - data
-* Green - VCC
+* Yellow - VCC
+* Green - OneWireData
 * Red - Not used (I might connect a [**DHT22**](https://www.hestore.hu/prod_getfile.php?id=8632) onto this wire later)
 * Black - GND
 
 **Note:** *The DHT11, DHT22, AM2302 sensors are very keen on the wiring length (<1m) and wiring quality. I hate them.*
 ![passive-hub](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/IMG_20210805_122427.jpg)
 
-### DS18B20
-
-![ds18b20](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/DS18B20-Symbol-200x300.png)
-
-### Raspberry Pi
-
-![rpi](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/76219_gpio.jpg)
