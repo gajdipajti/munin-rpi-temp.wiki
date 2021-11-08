@@ -14,11 +14,11 @@ AWG 28). The used wires are:
 * Red - Not used
 * Black - GND
 
-![telephonecalbe](/figs/phone-cable-flat-white-4-wire.jpg)
+![telephonecalbe](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/phone-cable-flat-white-4-wire.jpg)
 
 The cable is crimped into an RJ11 connector.
 
-![rj11](/figs/IMG_20211108_195507.jpg)
+![rj11](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/IMG_20211108_195507.jpg)
 
 **Note:** *Sometimes the black and red wires are not in order. If this is the case I cut out the red wire and bend the black one a little bit to be in the fourth hole.*
 
@@ -34,12 +34,12 @@ You have to open the telephone hub and reorder the wires. In this setup the **4k
 * Black - GND
 
 **Note:** *The DHT11, DHT22, AM2302 sensors are very keen on the wiring length (<1m) and wiring quality. I hate them.*
-![passive-hub](/figs/IMG_20210805_122427.jpg)
+![passive-hub](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/IMG_20210805_122427.jpg)
 
 ### DS18B20
 
-![ds18b20](/figs/DS18B20-Symbol-200x300.png)
+![ds18b20](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/DS18B20-Symbol-200x300.png)
 
 ### Raspberry Pi
 
-![rpi](/figs/76219_gpio.jpg)
+![rpi](https://github.com/gajdipajti/munin-rpi-temp/blob/master/wiki-figs/76219_gpio.jpg)
